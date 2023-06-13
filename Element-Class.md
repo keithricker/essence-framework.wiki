@@ -4,8 +4,7 @@ Some of this will be a repeat of previous documentation, but we'll be taking a b
 
 <img src="https://i.ibb.co/hW7SWFS/diagram4.png" width="70%" />
 
-
-### Returns: An object with the above attributes, and the following methods:
+#### Returns: An object with the above attributes, and the following methods:
 
 * **render** : returns the **HTML element** derived from the HTML returned from the object's template function + variables.
 * **setProperties:** All individual properties of the Element object are read-only. In order to set or alter any of the properties of the Element instance, you need to call the setProperties function, passing in an object with the keys/value pairs for the properties you want to set/alter.
