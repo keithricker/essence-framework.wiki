@@ -163,7 +163,7 @@ The **html** property of the **Display** instance allows for breaking out of the
 
 The diagram shows the basic flow. From the html, you apply a "data-template" property to the tags where you'd like dynamic content from an html item of the display.
 
-<img src="src/framework/resources/images/diagram1.png" />
+<img src="https://camo.githubusercontent.com/ff5b45629a6277b34581604853c6a478b2fc239cd2215646d4d764f706b2fde3/68747470733a2f2f692e6962622e636f2f4e4c5a6e3037422f6469616772616d332e706e67" width="70%" />
 
 Examples might be a search box, a "more from this author" button, or pagination. This is accomplished through the framework's **Element** class, which we'll get in to.
 
