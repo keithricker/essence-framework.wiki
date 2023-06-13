@@ -31,7 +31,9 @@ First you would extend the Base Factory Class (**APIFactory**) and define a ***g
    
     }
 
-Similar to props in react, the template will be updated when changes to record values necessitate a re-render (with this framework it's more like a "strong likelihood" for need of rerender) .
+Similar to props in react, the template will be updated when changes to record values necessitate a re-render (with this framework it's more like a "strong likelihood" for need of rerender).
+
+<img src="https://i.ibb.co/svFdjBm/diagram1.png" />
 
 **For furture release:**
 
@@ -98,8 +100,6 @@ The Display instance has a session object that handles persistence. The session.
 The **html** property of the **Display** instance allows for breaking out of the "list of things" nature of the framework thus far. The html property of the Display instance is an object mapping representing a collection of HTML elements outside of the Display (or inside) that you'd like to be dynamic. Like the elements discussed thus far, they do offer a level of control, including templating and auto-rerendering.
 
 The diagram shows the basic flow. From the html, you apply a "data-html" property to the tags where you'd like dynamic content from an html item of the display.
-
-<img src="https://i.ibb.co/svFdjBm/diagram1.png" />
 
 In code, the html item looks like:
 
