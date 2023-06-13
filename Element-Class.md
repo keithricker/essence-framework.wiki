@@ -2,7 +2,7 @@ In the Display Class documentation, one of the features outlined was the html pr
 
 Some of this will be a repeat of previous documentation, but we'll be taking a bit of a deeper dive. Here is an outline of the Element class' structure:
 
-<img src="https://i.ibb.co/c1BVxns/diagram4.png" width="70%" />
+<img src="https://i.ibb.co/80LPQC6/diagram4.png" width="70%" />
 
 #### Returns: An object with the above attributes, and the following methods:
 
