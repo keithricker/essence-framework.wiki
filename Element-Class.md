@@ -2,4 +2,4 @@ In the Display Class documentation, one of the features outlined was the html pr
 
 Some of this will be a repeat of previous documentation, but we'll be taking a bit of a deeper dive. Here is an outline of the Element class' structure:
 
-![](https://i.ibb.co/hW7SWFS/diagram4.png)
+<img src="https://i.ibb.co/hW7SWFS/diagram4.png" width="70%" />
