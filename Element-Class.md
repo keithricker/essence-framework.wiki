@@ -24,6 +24,7 @@ Let's say you have the following Element object:
       }
     })
 
+
 To change the name to "caption," and text to read "Welcome to the Team":
 
     const newProperties = { 
@@ -34,6 +35,7 @@ To change the name to "caption," and text to read "Welcome to the Team":
     }
     
     newElement.setProperties(newProperties)
+
 
 
 The reason for this:
