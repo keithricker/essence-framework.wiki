@@ -114,7 +114,9 @@ In code, the html item looks like:
 	    
     }
 
-<img src="https://i.ibb.co/NLZn07B/diagram3.png" width:"60%" />
+
+
+<img src="https://i.ibb.co/NLZn07B/diagram3.png" width="60%" />
 
 Examples might be a search box, a "more from this author" button, or pagination. This is accomplished through the framework's **Element** class, which we'll get in to.
 
