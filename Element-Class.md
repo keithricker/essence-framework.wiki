@@ -11,7 +11,7 @@ Some of this will be a repeat of previous documentation, but we'll be taking a b
 
 Let's say you have the following Element object:
 
-`
+
 const newElement = new Element({
   name: "header",
   template: (vars) => {
@@ -25,11 +25,9 @@ const newElement = new Element({
   }
 })
 
-`
 
 To change the name to "caption," and text to read "Welcome to the Team":
 
-`
 const newProperties = { 
   name: "caption",
   vars: { 
@@ -39,10 +37,9 @@ const newProperties = {
 
 newElement.setProperties(newProperties)
 
-`
+
 The reason for this:
 
-`
   newElement.name = "caption";
   /* Element is re-rendered */
 
@@ -51,5 +48,3 @@ The reason for this:
 
   newElement.set:Properties(newProperties)
   /* Only one re-render */
-
-`
