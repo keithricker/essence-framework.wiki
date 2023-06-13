@@ -2,7 +2,7 @@ In the Display Class documentation, one of the features outlined was the html pr
 
 Some of this will be a repeat of previous documentation, but we'll be taking a bit of a deeper dive. Here is an outline of the Element class' structure:
 
-<img src="https://i.ibb.co/hW7SWFS/diagram4.png" width="70%" />
+<img src="https://i.ibb.co/c1BVxns/diagram4.png" width="70%" />
 
 #### Returns: An object with the above attributes, and the following methods:
 
@@ -11,40 +11,38 @@ Some of this will be a repeat of previous documentation, but we'll be taking a b
 
 Let's say you have the following Element object:
 
-
-const newElement = new Element({
-  name: "header",
-  template: (vars) => {
-    return `<h1>${vars.headerText}</h1>`
-  }
-  vars: {
-    headerText: "Welcome"
-  }
-  style: {
-    color: "#ccc"
-  }
-})
-
+    const newElement = new Element({
+      name: "header",
+      template: (vars) => {
+        return `<h1>${vars.headerText}</h1>`
+      }
+      vars: {
+        headerText: "Welcome"
+      }
+      style: {
+        color: "#ccc"
+      }
+    })
 
 To change the name to "caption," and text to read "Welcome to the Team":
 
-const newProperties = { 
-  name: "caption",
-  vars: { 
-    headerText: "Welcome to the Team" 
-  } 
-}
-
-newElement.setProperties(newProperties)
+    const newProperties = { 
+      name: "caption",
+      vars: { 
+        headerText: "Welcome to the Team" 
+      } 
+    }
+    
+    newElement.setProperties(newProperties)
 
 
 The reason for this:
 
-  newElement.name = "caption";
-  /* Element is re-rendered */
-
-  newElement.vars.headerText = "Welcome to the team"
-  /* Element is re-rendered again. */
-
-  newElement.set:Properties(newProperties)
-  /* Only one re-render */
+    newElement.name = "caption";
+    /* Element is re-rendered */
+    
+    newElement.vars.headerText = "Welcome to the team"
+    /* Element is re-rendered again. */
+    
+    newElement.set:Properties(newProperties)
+    /* Only one re-render */
