@@ -23,8 +23,7 @@ Let's say you have the following Element object:
         color: "#ccc"
       }
     })
-
-
+<br />
 To change the name to "caption," and text to read "Welcome to the Team":
 
     const newProperties = { 
@@ -35,9 +34,7 @@ To change the name to "caption," and text to read "Welcome to the Team":
     }
     
     newElement.setProperties(newProperties)
-
-
-
+<br />
 The reason for this:
 
     newElement.name = "caption";
